@@ -10,11 +10,11 @@
     "build": "webpack --mode production --config webpack.config.js"
   },
   "dependencies": {
-    "@octokit/rest": "^18.5.2",
-    "@octokit/plugin-throttling": "^3.4.1"
+    "@octokit/rest": "^22.0.1",
+    "@octokit/plugin-throttling": "^11.0.3"
   },
   "devDependencies": {
-    "webpack": "^5.28.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.6.0"
   },
   "repository": {
